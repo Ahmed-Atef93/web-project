@@ -1,0 +1,92 @@
+/* shared section*/
+
+
+*{ 
+    margin: 0;
+    padding: 0;
+
+}
+/* nav style*/
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(40, 13, 140);
+    padding: 15px 20px;
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+}
+nav ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+}
+nav ul li a:hover{
+    color: gray;
+
+}
+nav  h1{
+   
+    color: red;
+    font-weight: bold;
+}
+
+
+
+
+.container{
+
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+
+}
+.card{
+    margin-top: 80px;
+}
+#home h1{
+    padding-top: 70px;
+    padding-left: 20px;
+    font-weight: bold;
+    color: rgb(40, 13, 140);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#home h2{
+    text-align: center;
+    font-weight: bold;
+    padding-top: 150px;
+}
+SPAN{
+    font-weight: bold;
+    color: RED;
+}
+#service{
+    padding-top: 50px;
+    padding-left: 30px;
+}
+.container-p{
+    padding-top: 70px;
+    
+}
+#about{
+    padding-top: 50px;
+    padding-left: 20px;
+    
+}
+#policies{
+    padding-top: 50px;
+    padding-left: 20px;
+}
+.container-m{
+    display: flex;
+    flex-direction: row;
+    gap: 200px;
+    
+}
+#help{
+     padding-top: 50px;
+    padding-left: 20px;
+}
